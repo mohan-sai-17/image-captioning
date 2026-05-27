@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+venv_tmp/
+env/
+.venv/
+
+# Data — large files, not committed
+data/images/
+data/*.pkl
+data/Flickr_8k*.txt
+data/captions.txt
+
+# Trained models (large)
+models/*.keras
+models/*.pkl
+
+# Outputs
+outputs/plots/*.png
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Local-only docs
+CONCEPTS.md
+TESTING_GUIDE.md
